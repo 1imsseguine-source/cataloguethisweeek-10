@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Blog de Cataloguethisweek</title>
+    <meta name="description" content="Ponte en contacto con el equipo de cataloguethisweek.com. ¡Nos encantará leer tus comentarios, preguntas y sugerencias!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">Blog de Cataloguethisweek</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="offers.html">Ofertas</a></li>
+                    <li><a href="about.html">Sobre Nosotros</a></li>
+                    <li><a href="country.html">Países</a></li>
+                    <li><a href="contact.html" class="active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="static-page-content">
+                <h1>¡Hablemos!</h1>
+                <p>¿Tienes alguna pregunta, una idea genial o simplemente te apetece saludar? ¡Nos encantaría saber de ti! Rellena el formulario de abajo y nuestro equipo se pondrá en contacto contigo lo antes posible.</p>
+                
+                <form class="contact-form" action="#" method="POST">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                    
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Cataloguethisweek – Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html>
